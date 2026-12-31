@@ -9,6 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Proposed ADRs for the agentic rebuild: 0005 (self-contained stack with
+  Postgres, Python and Docker), 0006 (supervised agent writes through
+  proposals, superseding the no-write rule in ADR 0003) and 0007 (HORTUS
+  design direction, superseding ADR 0004). Status is Proposed; no shipped
+  behavior changes yet.
+
+- Proposed ADR 0008 (Liquid Glass design direction), which supersedes the
+  proposed ADR 0007. It sets a rule for what may sit behind a glass panel
+  and lists the measured contrast ratios. Status is Proposed; no shipped
+  behavior changes yet.
+
 - `.github/dependabot.yml` ignoring `tailwindcss` major bumps so Dependabot
   stops proposing the v4 upgrade that broke the Netlify build.
 
