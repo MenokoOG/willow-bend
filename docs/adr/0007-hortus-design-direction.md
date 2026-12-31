@@ -1,6 +1,6 @@
 # 0007: HORTUS design direction
 
-Date: 2026-12-28 · Status: Proposed
+Date: 2026-12-28 · Status: Superseded by [ADR 0008](0008-liquid-glass-design-direction.md) on 2026-12-30, before acceptance
 
 Supersedes [ADR 0004](0004-voxel-art-direction-and-generated-graphics.md). The token-naming and class-stability decisions of [ADR 0002](0002-adopt-willow-bend-design-system.md) still stand.
 

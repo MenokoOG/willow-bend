@@ -1,6 +1,6 @@
 # 0008: Liquid Glass design direction
 
-Date: 2026-12-30 · Status: Proposed
+Date: 2026-12-30 · Status: Accepted (Lawrence, 2026-12-30)
 
 Supersedes [ADR 0007](0007-hortus-design-direction.md), which was Proposed and never accepted. Supersedes [ADR 0004](0004-voxel-art-direction-and-generated-graphics.md) in its place. The token-naming and class-stability decisions of [ADR 0002](0002-adopt-willow-bend-design-system.md) still stand.
 
@@ -88,9 +88,9 @@ Button labels: white on `#0066ff` is 4.83 in the light theme, and white on the h
 
 **Layout.** The hero is a split screen with text on the left. Feature sections alternate text and visual rows. No three equal columns. Full-height sections use `min-h-[100dvh]`.
 
-**Icons and copy.** Icons come from one inline SVG set. No emoji in the UI. The brief suggests Lucide or Heroicons. Either is a new dependency the accepted spec doesn't name, so the choice goes to Lawrence with the spec change below.
+**Icons and copy.** Icons are a small hand-drawn set of inline SVGs kept in one file. No emoji in the UI. The brief suggests Lucide or Heroicons. Lawrence ruled on 2026-12-30 to add no icon package.
 
-**Artwork.** The voxel renderer in `src/graphics/` and the voxel OG image don't fit this look. The accepted spec replaces them with code-drawn botanical SVGs, which were chosen for HORTUS. What replaces them under Liquid Glass is open.
+**Artwork.** The voxel renderer in `src/graphics/` and the voxel OG image don't fit this look. Code-drawn abstract shapes replace them, built from the four wash colors as CSS gradients and inline SVG, with a new OG image in the same style (Lawrence, 2026-12-30).
 
 ## Alternatives considered
 
@@ -109,7 +109,7 @@ Button labels: white on `#0066ff` is 4.83 in the light theme, and white on the h
 - `backdrop-filter` has a rendering cost. The target laptop has integrated graphics only. Performance is unmeasured. Next check: a frame-time budget for the busiest glass page in Phase 4, with the solid fallback as the fix if it misses.
 - Motion sits at 6 of 10, higher than HORTUS. More animation means more reduced-motion paths to test.
 - The system UI stack differs by operating system. That is accepted.
-- The accepted intent and spec name HORTUS and botanical SVG artwork. Accepting this ADR means a spec change that only Lawrence can accept, a new line in `DECISIONS.md`, and ADR 0007 marked "Superseded by 0008".
+- Icons are ours to draw and keep consistent. That is the price of adding nothing to the lockfile.
 - Undoing this is cheap: the token block is one file.
 
 ## Related
